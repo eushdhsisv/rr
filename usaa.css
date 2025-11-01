@@ -1,0 +1,360 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', sans-serif;
+    background-color: rgb(27, 57, 89);
+}
+
+.container {
+    max-width: 1100px;
+    height: fit-content;
+    margin-top: 50px;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+}
+
+.container_element {
+    width: 100%;
+    height: 100%;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 0;
+}
+
+.nav_one img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.nav_two {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.nav_two img {
+    width: 20px;
+    height: 20px;
+    object-fit: fill;
+    cursor: pointer;
+}
+
+.nav_two p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.nav_two span {
+    color: #fff;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.joinusaa {
+    margin-right: 20px;
+}
+
+.bordernav {
+    background-color: black;
+    width: 100%;
+    height: 1px;
+}
+
+.after_nav {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(27, 57, 89);
+}
+
+.after_nav p {
+    font-size: 15px;
+    font-weight: 300;
+    color: #fff;
+    padding: 10px;
+}
+
+.newusaa {
+    padding-bottom: 0;
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: 300;
+    color: #fff;
+}
+
+.nextusaa {
+    padding-bottom: 0;
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 4px;
+    font-size: 15px;
+    font-weight: 300;
+    color: #fff;
+}
+
+.easyusaa {
+    padding-bottom: 0;
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 0;
+    font-size: 15px;
+    font-weight: 300;
+    color: #fff;
+}
+
+.first button {
+    margin-top: 20px;
+    width: 110px;
+    height: fit-content;
+    color: rgb(28, 60, 94);
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    padding: 10px;
+    border-radius: 1px;
+    cursor: pointer;
+}
+
+
+
+/* login style */
+.login_part {
+    background-color: #fff;
+    padding: 15px;
+}
+
+.second {
+    width: 280px;
+}
+
+.second_one p{
+    font-size: 19px;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.823);
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.second_two {
+    position: relative;
+}
+
+.second_two input {
+    width: 100%;
+    height: 60px;
+    /* border: 2px solid  rgb(28, 60, 94); */
+    border: 1px solid rgb(168, 168, 168);
+    outline: none;
+    border-radius: 2px;
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 15px;
+    font-weight: 400;
+    color:  rgb(28, 60, 94);;
+}
+
+.second_two input:focus {
+    border: 2px solid  rgb(28, 60, 94);
+}
+
+.second_two label {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.818);
+}
+
+/* passinput */
+.second_two_two {
+    position: relative;
+}
+
+.second_two_two input {
+    width: 100%;
+    height: 60px;
+    /* border: 2px solid  rgb(28, 60, 94); */
+    border: 1px solid rgb(168, 168, 168);
+    border-top: 0;
+    outline: none;
+    border-radius: 2px;
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 15px;
+    font-weight: 400;
+    color:  rgb(28, 60, 94);
+}
+
+.second_two_two input:focus {
+    border: 2px solid  rgb(28, 60, 94);
+}
+
+.second_two_two label {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.818);
+}
+
+
+
+.second_three button{
+    width: 100%;
+    height: 40px;
+    border: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #fff;
+    background-color: rgba(67, 84, 36, 0.903);
+    margin-top: 25px;
+    border-radius: 1px;
+    margin-bottom: 35px;
+    cursor: pointer;
+}
+
+.second_four {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.second_four a {
+    color: rgb(16, 122, 203);
+    font-size: 14px;
+    font-weight: 400;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+footer {
+    max-width: 1100px;
+    margin-top: 80px;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+}
+
+.footer_one a {
+    font-size: 13px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.827);
+}
+
+.footer_two p {
+    font-size: 13px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.827);
+    margin-top: 5px;
+    margin-bottom: 4px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.fa-xmark  {
+    color: #fff;
+}
+
+.straight_line {
+    width: 1px;
+    height: 40px;
+    background-color: rgb(168, 168, 168);
+    position: absolute;
+    top: 10px;
+    right: 70px;
+}
+
+.show {
+    position: absolute;
+    top: 6px;
+    right: 18px;
+    font-size: 14px;
+    font-weight: 400;
+    color:  rgb(28, 60, 94);
+    cursor: pointer;
+}
+
+@media screen and (max-width: 700px) {
+
+    .first {
+        display: none;
+    }
+
+    .second {
+        width: 100%;
+    }
+
+    .container {
+        background-color: #fff;
+        margin-top: 0;
+        margin-bottom: 0;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 10px;
+    }
+
+    footer {
+        max-width: 1100px;
+        margin-top: 20px;
+        margin-bottom: 0;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .second_four {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 50px;
+    }
+
+    .after_nav {
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: gainsboro;
+    }
+    
+    .after_nav p {
+        font-size: 15px;
+        font-weight: 400;
+        color: #fff;
+        padding: 10px;
+        color: rgb(32, 58, 85);
+    }
+    
+
+}
